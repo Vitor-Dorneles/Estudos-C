@@ -1,0 +1,24 @@
+# Diretórios de build
+build/
+bin/
+
+# Arquivos compilados
+*.o
+*.out
+*.exe
+*.a
+*.so
+
+# Arquivos temporários
+*.swp
+*.tmp
+
+# Arquivos do VSCode
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
+
+# Arquivos de Aula
+*.pdf
+
