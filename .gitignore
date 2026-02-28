@@ -22,3 +22,9 @@ bin/
 # Arquivos de Aula
 *.pdf
 
+# Ignorar binários e cache
+build/
+bin/
+__pycache__/
+*.class
+.idea/
